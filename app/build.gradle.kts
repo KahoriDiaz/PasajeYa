@@ -24,6 +24,12 @@ android {
         buildConfigField("String", "FUNCTIONS_REGION", "\"southamerica-east1\"")
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
+
+        // APK liviano para subir al aula virtual: solo celulares de 64 bits (arm64-v8a).
+        // Se genera con ./gradlew assembleDebug -PsoloArm64
+        if (project.hasProperty("soloArm64")) {
+            ndk { abiFilters += "arm64-v8a" }
+        }
     }
 
     // Una sola llave para firmar el APK de prueba, en Android Studio y en GitHub Actions.
@@ -72,6 +78,10 @@ android {
     packaging {
         resources {
             excludes += "/META-INF/{AL2.0,LGPL2.1}"
+        }
+        // Las librerias nativas (ML Kit) van comprimidas dentro del APK: pesa casi la mitad.
+        jniLibs {
+            useLegacyPackaging = true
         }
     }
 }

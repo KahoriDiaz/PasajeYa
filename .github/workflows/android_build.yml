@@ -75,6 +75,20 @@ jobs:
           echo "APK publicado como $alterno"
 
 
+      - name: Publicar también un APK liviano (solo celulares de 64 bits)
+        if: success()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          ./gradlew --no-daemon assembleDebug -PsoloArm64
+          cp app/build/outputs/apk/debug/app-debug.apk PasajeYa-demo-liviano.apk
+          ls -la PasajeYa-demo-liviano.apk
+          for intento in 1 2 3; do
+            gh release upload apk-demo PasajeYa-demo-liviano.apk --clobber && exit 0
+            sleep 20
+          done
+          exit 1
+
       - name: Guardar los reportes de prueba
         if: failure()
         uses: actions/upload-artifact@v4
