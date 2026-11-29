@@ -16,6 +16,7 @@ ui-debug.log
 .firebase/
 *.keystore
 *.jks
+!app/pasajeya-demo.keystore
 .env
 .env.*
 

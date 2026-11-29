@@ -26,7 +26,22 @@ android {
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
 
+    // Una sola llave para firmar el APK de prueba, en Android Studio y en GitHub Actions.
+    // Antes cada compilacion de GitHub usaba una llave nueva y Android rechazaba el APK
+    // ("conflicto con un paquete existente"). Es solo para demostraciones: no sirve para Play Store.
+    signingConfigs {
+        getByName("debug") {
+            storeFile = file("pasajeya-demo.keystore")
+            storePassword = "android"
+            keyAlias = "pasajeyademo"
+            keyPassword = "android"
+        }
+    }
+
     buildTypes {
+        debug {
+            signingConfig = signingConfigs.getByName("debug")
+        }
         release {
             isMinifyEnabled = false
             proguardFiles(
