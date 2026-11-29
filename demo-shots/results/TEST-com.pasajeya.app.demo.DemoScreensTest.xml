@@ -1,20 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="com.pasajeya.app.demo.DemoScreensTest" tests="14" skipped="0" failures="0" errors="0" timestamp="2026-11-29T02:10:27.373Z" hostname="runnervm3lb7s" time="21.377">
+<testsuite name="com.pasajeya.app.demo.DemoScreensTest" tests="14" skipped="0" failures="0" errors="0" timestamp="2026-11-29T02:14:51.525Z" hostname="runnervm3lb7s" time="34.673">
   <properties/>
-  <testcase name="s07_registro_operador" classname="com.pasajeya.app.demo.DemoScreensTest" time="13.86"/>
-  <testcase name="s11_beneficio_activo" classname="com.pasajeya.app.demo.DemoScreensTest" time="0.655"/>
-  <testcase name="s08_verificacion" classname="com.pasajeya.app.demo.DemoScreensTest" time="0.43"/>
-  <testcase name="s01_bienvenida" classname="com.pasajeya.app.demo.DemoScreensTest" time="0.523"/>
-  <testcase name="s06_registro_conductor" classname="com.pasajeya.app.demo.DemoScreensTest" time="1.017"/>
-  <testcase name="s14_empresa" classname="com.pasajeya.app.demo.DemoScreensTest" time="1.142"/>
-  <testcase name="s10_beneficio_correo" classname="com.pasajeya.app.demo.DemoScreensTest" time="0.305"/>
-  <testcase name="s13_reclamo" classname="com.pasajeya.app.demo.DemoScreensTest" time="0.701"/>
-  <testcase name="s12_resumen_viaje" classname="com.pasajeya.app.demo.DemoScreensTest" time="0.527"/>
-  <testcase name="s02_login" classname="com.pasajeya.app.demo.DemoScreensTest" time="0.346"/>
-  <testcase name="s09_beneficio_inicio" classname="com.pasajeya.app.demo.DemoScreensTest" time="0.31"/>
-  <testcase name="s04_rol" classname="com.pasajeya.app.demo.DemoScreensTest" time="0.328"/>
-  <testcase name="s03_login_lleno" classname="com.pasajeya.app.demo.DemoScreensTest" time="0.367"/>
-  <testcase name="s05_registro_pasajero" classname="com.pasajeya.app.demo.DemoScreensTest" time="0.863"/>
+  <testcase name="s07_registro_operador" classname="com.pasajeya.app.demo.DemoScreensTest" time="29.265"/>
+  <testcase name="s11_beneficio_activo" classname="com.pasajeya.app.demo.DemoScreensTest" time="0.436"/>
+  <testcase name="s08_verificacion" classname="com.pasajeya.app.demo.DemoScreensTest" time="0.29"/>
+  <testcase name="s01_bienvenida" classname="com.pasajeya.app.demo.DemoScreensTest" time="0.344"/>
+  <testcase name="s06_registro_conductor" classname="com.pasajeya.app.demo.DemoScreensTest" time="0.772"/>
+  <testcase name="s14_empresa" classname="com.pasajeya.app.demo.DemoScreensTest" time="0.882"/>
+  <testcase name="s10_beneficio_correo" classname="com.pasajeya.app.demo.DemoScreensTest" time="0.235"/>
+  <testcase name="s13_reclamo" classname="com.pasajeya.app.demo.DemoScreensTest" time="0.56"/>
+  <testcase name="s12_resumen_viaje" classname="com.pasajeya.app.demo.DemoScreensTest" time="0.248"/>
+  <testcase name="s02_login" classname="com.pasajeya.app.demo.DemoScreensTest" time="0.261"/>
+  <testcase name="s09_beneficio_inicio" classname="com.pasajeya.app.demo.DemoScreensTest" time="0.243"/>
+  <testcase name="s04_rol" classname="com.pasajeya.app.demo.DemoScreensTest" time="0.232"/>
+  <testcase name="s03_login_lleno" classname="com.pasajeya.app.demo.DemoScreensTest" time="0.253"/>
+  <testcase name="s05_registro_pasajero" classname="com.pasajeya.app.demo.DemoScreensTest" time="0.649"/>
   <system-out><![CDATA[]]></system-out>
   <system-err><![CDATA[WARNING: A Java agent has been loaded dynamically (/home/runner/.gradle/caches/modules-2/files-2.1/net.bytebuddy/byte-buddy-agent/1.14.17/e3c251a39dc90badaf71c83427ba46840f219d8d/byte-buddy-agent-1.14.17.jar)
 WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning

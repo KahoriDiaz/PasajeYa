@@ -23,16 +23,16 @@ w: file:///home/runner/work/PasajeYa/PasajeYa/app/build.gradle.kts:78:30: 'fun <
 > Task :app:preDebugBuild UP-TO-DATE
 > Task :app:checkKotlinGradlePluginConfigurationErrors SKIPPED
 > Task :app:generateDebugBuildConfig
-> Task :app:generateDebugResValues
 > Task :app:checkDebugAarMetadata
+> Task :app:generateDebugResValues
 > Task :app:processDebugGoogleServices
 > Task :app:mapDebugSourceSetPaths
 > Task :app:generateDebugResources
 > Task :app:packageDebugResources
+> Task :app:mergeDebugResources
 > Task :app:createDebugCompatibleScreenManifests
 > Task :app:extractDeepLinksDebug
 > Task :app:parseDebugLocalResources
-> Task :app:mergeDebugResources
 > Task :app:processDebugMainManifest
 > Task :app:processDebugManifest
 > Task :app:javaPreCompileDebug
@@ -48,6 +48,7 @@ w: file:///home/runner/work/PasajeYa/PasajeYa/app/build.gradle.kts:78:30: 'fun <
 > Task :app:packageDebugUnitTestForUnitTest
 > Task :app:generateDebugUnitTestConfig
 > Task :app:kspDebugKotlin
+
 > Task :app:compileDebugKotlin
 w: file:///home/runner/work/PasajeYa/PasajeYa/app/src/main/java/com/pasajeya/app/feature/fare/ui/FareEstimateScreen.kt:321:56 'val Icons.Filled.ArrowBack: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.ArrowBack.
 w: file:///home/runner/work/PasajeYa/PasajeYa/app/src/main/java/com/pasajeya/app/feature/trip/ui/passenger/PassengerTripContent.kt:242:42 'val Icons.Filled.Logout: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.Logout.
@@ -66,9 +67,10 @@ w: file:///home/runner/work/PasajeYa/PasajeYa/app/src/main/java/com/pasajeya/app
 > Task :app:hiltJavaCompileDebugUnitTest NO-SOURCE
 > Task :app:processDebugUnitTestJavaRes
 > Task :app:transformDebugUnitTestClassesWithAsm
-OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
 > Task :app:testDebugUnitTest
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1795918047108.json
+
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1795918334574.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/PasajeYa/PasajeYa/build/reports/problems/problems-report.html
 
@@ -78,6 +80,6 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.6.0/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 3m 33s
+BUILD SUCCESSFUL in 3m 28s
 37 actionable tasks: 37 executed
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.6.0/userguide/configuration_cache_enabling.html
