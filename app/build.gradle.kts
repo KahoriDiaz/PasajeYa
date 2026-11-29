@@ -54,6 +54,20 @@ android {
         getByName("test").resources.srcDir("../shared")
     }
 
+    testOptions {
+        unitTests {
+            // Para las capturas de pantalla del video de demostracion (Robolectric + Roborazzi).
+            isIncludeAndroidResources = true
+            all { test ->
+                if (project.hasProperty("screens")) {
+                    test.systemProperty("pasajeya.screens", "true")
+                    test.systemProperty("roborazzi.test.record", "true")
+                    test.maxHeapSize = "3g"
+                }
+            }
+        }
+    }
+
     packaging {
         resources {
             excludes += "/META-INF/{AL2.0,LGPL2.1}"
@@ -123,6 +137,12 @@ dependencies {
     testImplementation(libs.mockk)
     testImplementation(libs.turbine)
     testImplementation(libs.kotlinx.coroutines.test)
+    testImplementation(libs.androidx.junit)
+    testImplementation(platform(libs.androidx.compose.bom))
+    testImplementation(libs.androidx.compose.ui.test.junit4)
+    testImplementation("org.robolectric:robolectric:4.14.1")
+    testImplementation("io.github.takahirom.roborazzi:roborazzi:1.32.2")
+    testImplementation("io.github.takahirom.roborazzi:roborazzi-compose:1.32.2")
 
     androidTestImplementation(libs.androidx.junit)
     androidTestImplementation(libs.androidx.espresso.core)

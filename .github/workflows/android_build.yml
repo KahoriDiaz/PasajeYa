@@ -2,7 +2,7 @@ name: Compilar la app
 
 on:
   push:
-    branches: ["**"]
+    branches-ignore: ["demo-capturas"]
   pull_request:
   workflow_dispatch:
 
