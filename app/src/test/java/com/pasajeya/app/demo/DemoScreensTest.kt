@@ -203,7 +203,7 @@ class DemoScreensTest {
     @Test fun s10_beneficio_correo() = show("10_beneficio_correo") {
         BenefitScreen({}, {}, viewModel = benefitVm(
             UserBenefit(BenefitStatus.PENDING_CODE, kind = "university"),
-            BenefitRequestState(stage = "email_link_sent", expiresAtMillis = null, attempts = 1, institutionalEmail = "lucia.quispe@ucsm.edu.pe")
+            BenefitRequestState(stage = "link_sent", expiresAtMillis = null, attempts = 1, institutionalEmail = "lucia.quispe@ucsm.edu.pe")
         ))
     }
 
@@ -222,7 +222,7 @@ class DemoScreensTest {
         passengerFirstName = "Lucía", passengerAge = 21, fareType = "university",
         boardingStopIndex = 2, boardingStopName = "Plaza Cayma", alightingStopIndex = 9, alightingStopName = "Universidad Católica",
         fareBreakdown = FareBreakdown(
-            distanceMeters = 4_120.0, baseFarePerKmCents = 9, fuelIndex = 0.97, calculatedCents = 96,
+            distanceMeters = 4_120.0, baseFarePerKmCents = 9, fuelIndex = 1.0, calculatedCents = 96,
             officialFareCents = 130, regularCents = 100,
             benefit = FareBenefit(kind = "university", percent = 50, officialUniversityFareCents = 65, discountCents = 50, isStudent = true),
             totalCents = 50, capped = false, minApplied = false, fareVersionId = "diesel-2026-11-28"
@@ -236,7 +236,6 @@ class DemoScreensTest {
     }
 
     @Test fun s12_resumen_viaje() {
-        tall(1500)
         val vm = TripSummaryViewModel(SavedStateHandle(mapOf("tripId" to "viaje-demo")), trips())
         show("12_resumen_viaje") { TripSummaryScreen(viewModel = vm, onClaim = {}, onBack = {}) }
     }
