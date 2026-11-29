@@ -21,7 +21,13 @@ jobs:
           packages: "platforms;android-35 build-tools;35.0.0 platform-tools"
       - uses: gradle/actions/setup-gradle@v4
       - name: Generar capturas
-        run: ./gradlew --no-daemon testDebugUnitTest --tests 'com.pasajeya.app.demo.*' -Pscreens=true 2>&1 | tee gradle-screens.log
+        run: |
+          for i in 1 2 3; do
+            ./gradlew --no-daemon testDebugUnitTest --tests 'com.pasajeya.app.demo.*' -Pscreens=true > gradle-screens.log 2>&1 && break
+            grep -q "429" gradle-screens.log || break
+            echo "Maven Central limito las descargas; reintento $i"; sleep 60
+          done
+          tail -40 gradle-screens.log
         continue-on-error: true
       - name: Guardar capturas y resultados en la rama
         run: |
